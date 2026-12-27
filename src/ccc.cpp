@@ -35,7 +35,7 @@ string getbasepath(const char* p)
 
 void printversion()
 {
-	cout << "ccc version 1.500 - Urban Zombie Edition" << endl;
+	cout << "ccc version 1.600 - Calculator Edition" << endl;
 }
 
 void printusage()
